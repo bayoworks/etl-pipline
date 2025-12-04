@@ -1,0 +1,23 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Sensitive environment files
+
+.env
+*.env
+
+# Virtual environment (if using Python)
+venv/
+env/
+
+# IDE/editor specific files
+.vscode/
+
+aws/
